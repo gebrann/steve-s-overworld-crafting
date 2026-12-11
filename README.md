@@ -19,3 +19,4 @@ Built purely with HTML, CSS, n JS with 0 external image or audio files, sfx use 
 
 ## Notes
 Used AI help for parts of the code since my energy's declining over the past few months.
+This project isn't affiliated with Minecraft or Warner Bros, it's purely fanmade project
