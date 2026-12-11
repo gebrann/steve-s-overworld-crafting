@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>steve's overworld crafting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1>steve's overworld crafting &amp; survival terminal</h1>
+        <p id="hint">pick a material, then click a grid cell to place it. rightclick a cell to clear it.</p>
+    </header>
+    <main class="layout">
+        <section class="workbench" aria-label="crafting table">
+            <h2>crafting table</h2>
+            <div class="craft-area">
+                <div class="grid" id="grid" role="grid" aria-label="3x3 craft grid">
+                    <div class="slot grid-slot" data-index="0" role="gridcell" tabindex="0"></div>
+                    <div class="slot grid-slot" data-index="1" role="gridcell" tabindex="0"></div>
+                    <div class="slot grid-slot" data-index="2" role="gridcell" tabindex="0"></div>
+                    <div class="slot grid-slot" data-index="3" role="gridcell" tabindex="0"></div>
+                    <div class="slot grid-slot" data-index="4" role="gridcell" tabindex="0"></div>
+                    <div class="slot grid-slot" data-index="5" role="gridcell" tabindex="0"></div>
+                    <div class="slot grid-slot" data-index="6" role="gridcell" tabindex="0"></div>
+                    <div class="slot grid-slot" data-index="7" role="gridcell" tabindex="0"></div>
+                    <div class="slot grid-slot" data-index="8" role="gridcell" tabindex="0"></div>
+                </div>
+                <div class="arrow" aria-hidden="true"></div>
+                <div id="output" class="slot output-slot" role="button" tabindex="0" aria-label="craft output"></div>
+            </div>
+            <button id="clear-btn" class="btn" type="button">clear grid</button>
+            <p id="status" class="status" aria-live="polite">grid's empty.</p>
+            <h2>inventory</h2>
+            <div id="inventory" class="inventory" aria-label="material inv">
+            <button class="slot inv-item" type="button" data-item="stick">stick</button>
+            <button class="slot inv-item" type="button" data-item="iron_ingot">iron ingot</button>
+            <button class="slot inv-item" type="button" data-item="redstone">redstone</button>
+            <button class="slot inv-item" type="button" data-item="potato">potato</button>
+            <button class="slot inv-item" type="button" data-item="pink_wool">pink wool</button>
+            <button class="slot inv-item" type="button" data-item="blue_cube">blue cube (orb)</button>
+            </div>
+        </section>
+        <aside id="compendium" class="compendium" aria-label="unlocked movie compendium">
+            <h2>unlocked movie compendium</h2>
+            <p id="compendium-empty" class="empty">no unlocked movie yet. craft an item n click da output slot to add it here.</p>
+            <div id="compendium-list" class="compendium-list">
+            </div>
+        </aside>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
